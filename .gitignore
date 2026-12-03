@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+analises/
+.vscode/
+
+# arquivos de trabalho locais (nao publicar)
+ROTEIRO_VIDEO.md
+CLAUDE.md
